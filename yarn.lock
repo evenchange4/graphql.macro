@@ -2779,10 +2779,10 @@ flow-annotation-check@1.8.1:
     glob "7.1.1"
     load-pkg "^3.0.1"
 
-flow-bin@0.93.0:
-  version "0.93.0"
-  resolved "https://registry.yarnpkg.com/flow-bin/-/flow-bin-0.93.0.tgz#9192a08d88db2a8da0ff55e42420f44539791430"
-  integrity sha512-p8yq4ocOlpyJgOEBEj0v0GzCP25c9WP0ilFQ8hXSbrTR7RPKuR+Whr+OitlVyp8ocdX0j1MrIwQ8x28dacy1pg==
+flow-bin@0.353.0:
+  version "0.353.0"
+  resolved "https://registry.yarnpkg.com/flow-bin/-/flow-bin-0.353.0.tgz#76ebb7fcfdd8ad9cbd5283b84d379650d726f6a7"
+  integrity sha512-TvXUY+zsM4pn2HC3TpSRhYI8lMVKxS0sVKXbr7QNT+zfTreKFCUsCGUzTyaNcKzKRad4UdoMi98CKGggBbhR1w==
 
 flow-copy-source@^2.0.3:
   version "2.0.3"
